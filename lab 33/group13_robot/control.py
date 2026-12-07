@@ -1,4 +1,4 @@
-"""Wheel commands are signed Arduino PWM values, ordered left then right."""
+"""wheel cmds are signed pwm vals and ordered left then right"""
 import math
 
 COMMAND_TIMEOUT = 0.30
@@ -58,7 +58,7 @@ def distances(line, diameter, ticks_per_rev):
 
 
 def wheel_pwm(linear, angular, track_width, full_speed):
-    """Approximate signed PWM from linear (m/s) and angular (rad/s) speed."""
+    """aprox pwm values for linear and ang speed"""
     offset = angular * track_width / 2
     left = linear - offset
     right = linear + offset
