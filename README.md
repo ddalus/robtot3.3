@@ -58,3 +58,10 @@ Open 3 diff terminals:
 
 wheel_diameter_m = meas across tire use meters
 track_width_m = measure side to side, from middle of left to middle of right tires tread
+
+
+I think 
+0.065
+120
+0.15
+0.3
