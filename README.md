@@ -54,3 +54,7 @@ Open 3 diff terminals:
 | `o` / `c` | simulate an obstacle or clear it |
 | `x` | latch e stop from any state |
 | `q` | request e stop and quit the keyboard node |
+
+
+wheel_diameter_m = meas across tire use meters
+track_width_m = measure side to side, from middle of left to middle of right tires tread
